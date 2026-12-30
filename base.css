@@ -476,9 +476,12 @@ body {
   min-height: 130px;
 }
 
+/* Same-size thumbnail for every photo; the click-to-open view (#full-image) keeps the real shape */
 #image-preview {
-  max-width: 100px;
-  max-height: 120px;
+  width: 112px;
+  height: 140px;
+  object-fit: cover;
+  object-position: center 25%; /* favor the upper part, where faces usually are */
   margin: 10px;
   border: 1px dashed var(--dark-purple);
   border-radius: 20px;
